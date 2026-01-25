@@ -1,0 +1,87 @@
+{
+  "name": "Aditya Kumar",
+  "title": "Full-Stack Web Developer",
+  "location": "Bhubaneswar, Odisha, IN",
+  "summary": "Focused on clean UI, strong fundamentals, and scalable full-stack systems.",
+  "stack": [
+    {
+      "group": "Frontend",
+      "items": [
+        { "name": "HTML", "level": 95 },
+        { "name": "CSS", "level": 90 },
+        { "name": "JavaScript", "level": 85 },
+        { "name": "React.js", "level": 80 },
+        { "name": "TailwindCSS", "level": 75 }
+      ]
+    },
+    {
+      "group": "Backend",
+      "items": [
+        { "name": "FastAPI", "level": 75 },
+        { "name": "Python", "level": 70 },
+        { "name": "REST APIs", "level": 80 }
+      ]
+    },
+    {
+      "group": "Database",
+      "items": [{ "name": "PostgreSQL", "level": 65 }]
+    },
+    {
+      "group": "Fundamentals",
+      "items": [
+        { "name": "Data Structures & Algorithms", "note": "Actively learning" },
+        { "name": "Java (DSA)", "note": "Core focus" },
+        { "name": "Problem solving" }
+      ]
+    },
+    {
+      "group": "Tools",
+      "items": ["Git", "GitHub", "Linux", "VS Code"]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Full-Stack Developer (Learning & Building)",
+      "period": "2024 — Present",
+      "focus": [
+        "React component architecture",
+        "Context API & state management",
+        "FastAPI integration",
+        "Database-backed apps"
+      ],
+      "outcome": "Built multiple integrated projects while strengthening DSA foundations."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Web-based OS UI (Dock + Apps)",
+      "status": "In Progress",
+      "highlights": [
+        "Dock-based UI with multiple apps (Notes, etc.)",
+        "Reusable components and consistent design system",
+        "Backend-ready architecture for persistence"
+      ],
+      "stack": ["React", "TailwindCSS", "FastAPI", "PostgreSQL"]
+    }
+  ],
+  "progress": [
+    {
+      "area": "DSA",
+      "detail": "Practicing arrays, strings, hash maps, stacks, queues, linked lists, trees, and patterns."
+    },
+    {
+      "area": "Frontend",
+      "detail": "Improving UI quality with Tailwind and reusable React components."
+    },
+    {
+      "area": "Backend",
+      "detail": "Designing REST APIs with FastAPI and integrating with frontend."
+    }
+  ],
+  "education": [
+    {
+      "program": "Bachelor's Degree",
+      "field": "Computer Science / Information Technology"
+    }
+  ]
+}
