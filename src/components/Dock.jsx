@@ -75,8 +75,8 @@ const Dock = ({ windowsState, setWindowsState }) => {
       </div>
 
       <div
-        onClick={() => window.open("mailto:adityakumar4176o@gmail.com", "_blank")}
-        className={iconClass}
+               onClick={() => window.location.href = "mailto:adityakumar4176o@gmail.com"}
+         className={iconClass}
       >
         <img
           src="/doc-icons/mail.svg"
