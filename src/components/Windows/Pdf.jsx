@@ -1,9 +1,10 @@
 import React from 'react'
 import Window from './Window'
 
-const Pdf = () => {
+const Pdf = ({ windowName, setWindowsState }) => {
   return (
-    <Window title="Resume.pdf">
+    <Window title="Resume.pdf"  windowName={windowName} // Lowercase to match App.js state keys
+      setWindowsState={setWindowsState}>
       <div className="absolute inset-0 bg-[#323639] flex flex-col overflow-hidden">
         
         {/* Optional: Minimalist Top Bar / PDF Controls Mockup */}

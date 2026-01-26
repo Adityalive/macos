@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import Window from './Window'
 
-const Profile = () => {
+const Profile = ({ windowName, setWindowsState }) => {
   const [profile, setProfile] = useState(null)
 
   useEffect(() => {
@@ -12,7 +12,11 @@ const Profile = () => {
 
   if (!profile) {
     return (
-      <Window title="Profile">
+      <Window 
+        title="Profile" 
+        windowName={windowName}
+        setWindowsState={setWindowsState}
+      >
         <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-b from-[#0a0a0b] via-[#0e0e10] to-[#0a0a0b]">
           <div className="rounded-xl border border-white/10 bg-white/5 px-6 py-4 font-sans text-xs uppercase tracking-[0.2em] text-zinc-400 shadow-lg backdrop-blur-sm">
             <span className="inline-block animate-pulse">Loading profile…</span>
@@ -23,7 +27,11 @@ const Profile = () => {
   }
 
   return (
-    <Window title="Profile">
+    <Window 
+      title="Profile" 
+      windowName={windowName}
+      setWindowsState={setWindowsState}
+    >
       <div className="absolute inset-0 overflow-y-auto bg-gradient-to-b from-[#0a0a0b] via-[#0e0e10] to-[#0a0a0b] text-zinc-200 selection:bg-zinc-700/60 custom-scrollbar">
         <div className="max-w-5xl mx-auto px-6 sm:px-10 py-12 sm:py-20">
           

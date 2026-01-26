@@ -13,3 +13,30 @@
 .custom-scrollbar::-webkit-scrollbar-thumb:hover {
   background: rgba(255, 255, 255, 0.2);
 }
+/* Target the internal container of react-console-emulator */
+.terminal-wrapper div {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.1) transparent;
+}
+
+/* Custom Scrollbar for Chrome/Safari */
+.terminal-wrapper div::-webkit-scrollbar {
+  width: 5px;
+}
+
+.terminal-wrapper div::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+.window-drag-handle {
+  cursor: grab;
+}
+
+.window-drag-handle:active {
+  cursor: grabbing;
+}
+
+/* Ensure buttons inside the handle still show a pointer */
+.window-drag-handle button {
+  cursor: pointer;
+}
