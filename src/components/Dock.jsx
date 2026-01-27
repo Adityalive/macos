@@ -57,7 +57,7 @@ const Dock = ({ windowsState, setWindowsState }) => {
       <div
         onClick={() =>
           window.open(
-            "https://www.linkedin.com/in/ankur-prajapati-177542231/",
+            "https://www.linkedin.com/in/aditya-kumar-1902ba365?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
             "_blank"
           )
         }
